@@ -5,3 +5,5 @@
 - `morte_personagem*.mp3`: gravacao do Kaleo.
 
 - rua_transito.mp3: gravacao de rua "City", de gezortenplotz (https://freesound.org/people/gezortenplotz/sounds/44796/), licenca CC BY, editada por Porrumentzio para o app Blanket. Aqui: mono, volume mais baixo e repetida em camadas ate 15 minutos.
+- mato_dia.mp3: "Birds" de kvgarlic (https://freesound.org/people/kvgarlic/sounds/156826/, CC0) e "Wind" de felix.blume (https://freesound.org/people/felix.blume/sounds/217506/, CC0).
+- mato_noite.mp3: "Crickets Chirping At Night" de Lisa Redfern (https://soundbible.com/2083-Crickets-Chirping-At-Night.html, dominio publico) e o mesmo vento.
