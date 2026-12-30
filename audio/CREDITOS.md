@@ -3,3 +3,5 @@
   Ordem: Ascend, Flying Temple, Lost Utopia, Starting Over, Vessel of Eternity, Bow For Me.
 - `respiracao_ofegante.mp3`: UncleSigmund, freesound.org/s/30709, CC0.
 - `morte_personagem*.mp3`: gravacao do Kaleo.
+
+- rua_transito.mp3: gravacao de rua "City", de gezortenplotz (https://freesound.org/people/gezortenplotz/sounds/44796/), licenca CC BY, editada por Porrumentzio para o app Blanket. Aqui: mono, volume mais baixo e repetida em camadas ate 15 minutos.
