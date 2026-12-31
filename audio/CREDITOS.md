@@ -12,3 +12,4 @@
 - tsunami_alerta.mp3 e tsunami_onda.mp3: explosao, alarme, sirene e estrondo feitos para a Brasil City (ferramentas/audio/tsunami.py do projeto), voz sintetica Piper pt_BR "faber" (CC0) e "Waves" de Luftrum (https://freesound.org/people/Luftrum/sounds/48412/), licenca CC BY, mais grave.
 - ventania.mp3: vento, batidas e sirenes de bombeiro feitos para a Brasil City (ferramentas/audio/ventania.py do projeto).
 - sirene_uivo.mp3, sirene_rapida.mp3, sirene_bitonal.mp3 e sirene_buzina.mp3: feitas para a Brasil City (ferramentas/audio/sirene.py do projeto).
+- login_madrugada_no_monitor.mp3: "Madrugada no Monitor", enviada pelo Kaleo (tela de login).
